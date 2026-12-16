@@ -1,32 +1,32 @@
 {
-  "fetchedAt": "2026-12-15T10:54:00.080Z",
+  "fetchedAt": "2026-12-16T06:41:11.239Z",
   "source": "oilprice.com",
   "wti": {
     "symbol": "WTI",
     "name": "West Texas Intermediate",
-    "priceUsd": 76.61,
-    "priceUsdPrev": 77.2,
-    "changeUsd": -0.59,
-    "changePct": -0.76,
+    "priceUsd": 76.42,
+    "priceUsdPrev": 76.61,
+    "changeUsd": -0.19,
+    "changePct": -0.25,
     "currency": "USD"
   },
   "brent": {
     "symbol": "Brent",
     "name": "Brent Crude",
-    "priceUsd": 83.43,
-    "priceUsdPrev": 84.77,
-    "changeUsd": -1.34,
-    "changePct": -1.58,
+    "priceUsd": 83.69,
+    "priceUsdPrev": 83.43,
+    "changeUsd": 0.26,
+    "changePct": 0.31,
     "currency": "USD"
   },
   "wcs": {
     "symbol": "WCS",
     "name": "Western Canadian Select",
     "priceUsd": 65.17,
-    "priceUsdPrev": 69.56,
-    "changeUsd": -4.39,
-    "changePct": -6.31,
+    "priceUsdPrev": 65.17,
+    "changeUsd": 0,
+    "changePct": 0,
     "currency": "USD",
-    "differentialToWti": -11.44
+    "differentialToWti": -11.25
   }
 }
